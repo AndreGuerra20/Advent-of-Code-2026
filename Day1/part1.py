@@ -26,7 +26,10 @@ def main():
     most_common_ids =  [id for id, count in count_list[:3]]  # Get the first three items and extract the IDs
     # print("Most common IDs:", most_common_ids)
     
-    result = math.prod(most_common_ids)  # Calculate the product of the three most common IDs
+    result = 1
+    for id in most_common_ids:
+        result *= id  # Calculate the product of the three most common IDs
+    # result = math.prod(most_common_ids)  # Calculate the product of the three most common IDs
     print("Result:", result)  # Print the result
 
 if __name__ == "__main__":

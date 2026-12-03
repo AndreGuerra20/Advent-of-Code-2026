@@ -10,10 +10,8 @@ Each day has its own folder containing the solution and the puzzle input:
 Advent of Code 2026/
 ├── Day1/
 │   ├── input.txt
-│   └── main.py
-├── Day2/
-│   ├── input.txt
-│   └── main.py
+│   └── part1.py
+|   └── part2.py
 ├── LICENSE
 └── README.md
 ```
@@ -33,8 +31,7 @@ python Day2/main.py
 
 | Day | Puzzle | Approach | Status |
 |:---:|--------|----------|:------:|
-| 1 | Product of the 3 most frequent IDs | Count occurrences with a dictionary, sort by frequency (descending) and multiply with `math.prod` | ✅ |
-| 2 | Product of the 3 least frequent IDs | Same counting as Day 1, sorted by frequency (ascending) | ✅ |
+| 1 | Product of the 3 most frequent IDs | Count occurrences with a dictionary, sort by frequency (descending/ascending) and multiply with `math.prod` or a for loop | ✅ |
 
 ## 📄 License
 
