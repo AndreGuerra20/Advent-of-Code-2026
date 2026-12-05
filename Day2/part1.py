@@ -18,7 +18,8 @@ def main():
         while waypoints_pointer < len(waypoints) and waypoints[waypoints_pointer] != char:
             waypoints_pointer += 1
                 
-    result = waypoints_pointer  # Add 1 to convert from 0-based index to 1-based position
+    # The robot started at index 0, so its final index is the total distance travelled
+    result = waypoints_pointer
     print(f"Result: {result}")
     
 if __name__ == "__main__":
